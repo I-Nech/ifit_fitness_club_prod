@@ -103,3 +103,4 @@ if __name__ == "__main__":
     application.add_handler(conv_handler)
     logger.info("БОТ ЗАПУЩЕН 🟩")
     application.run_polling()
+    # первый для перекроя
